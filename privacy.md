@@ -3,10 +3,10 @@ title: Privacy Policy
 ---
 # Privacy Policy
 
-**[SCHOOL NAME]**, [SCHOOL ADDRESS]
+**[Firstcry Intellitots]**, [S.R.Nagar]
 Last updated: 17 December 2026
 
-This policy explains how [SCHOOL NAME] ("the school") uses personal information in its school management software, and in the WhatsApp messages it sends to parents and guardians.
+This policy explains how [Firstcry Intellitots] ("the school") uses personal information in its school management software, and in the WhatsApp messages it sends to parents and guardians.
 
 ## What we keep
 
@@ -41,6 +41,6 @@ Parents and guardians can ask to see, correct or delete the information we hold 
 
 ## Contact
 
-[SCHOOL NAME]
-Email: [EMAIL]
-Phone: [PHONE]
+[Firstcry Intellitots]
+Email: [firscryintellitotssrnagar@gmail.com]
+Phone: [9888599944]
